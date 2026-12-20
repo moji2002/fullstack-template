@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "entry": ["frontend/src/main.tsx", "tests/**/*.test.ts"],
+  "project": [
+    "api/**/*.ts",
+    "shared/**/*.ts",
+    "frontend/src/**/*.ts",
+    "frontend/src/**/*.tsx",
+    "tests/**/*.ts"
+  ]
+}
