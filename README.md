@@ -19,6 +19,12 @@
   <img src="docs/github-preview.svg" alt="Fullstack Template architecture preview" width="960" />
 </p>
 
+<p align="center">
+  <a href="#getting-started">
+    <img src="https://img.shields.io/badge/Quick_start-pnpm_dev-8b5cf6?logo=pnpm&logoColor=white" alt="Quick start with pnpm dev" />
+  </a>
+</p>
+
 ## What is inside
 
 | Area     | Included                                                               |

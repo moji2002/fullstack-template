@@ -10,6 +10,24 @@
       <stop offset="0" stop-color="#8b5cf6" />
       <stop offset="1" stop-color="#22d3ee" />
     </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172033" />
+      <stop offset="1" stop-color="#0f172a" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020617" flood-opacity=".55" />
+    </filter>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="1" opacity=".35" />
     </pattern>
@@ -22,9 +40,14 @@
   <rect width="960" height="360" rx="24" fill="url(#grid)" />
   <circle cx="840" cy="40" r="180" fill="#8b5cf6" opacity=".12" />
   <circle cx="80" cy="350" r="170" fill="#22d3ee" opacity=".10" />
+  <circle cx="780" cy="120" r="220" fill="url(#halo)" />
 
   <text x="48" y="58" fill="#f8fafc" font-family="Arial, sans-serif" font-size="24" font-weight="700">Fullstack Template</text>
   <text x="48" y="84" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">One foundation. Every layer ready.</text>
+  <path d="M850 100l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#67e8f9" opacity=".8" filter="url(#glow)" />
+  <path d="M92 104l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#c4b5fd" opacity=".75" />
+  <rect x="748" y="42" width="164" height="32" rx="16" fill="#312e81" stroke="#8b5cf6" />
+  <text x="830" y="62" text-anchor="middle" fill="#e9d5ff" font-family="Arial, sans-serif" font-size="11" font-weight="700">READY TO SHIP</text>
 
   <text x="324" y="178" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10">HTTP</text>
   <line x1="304" y1="194" x2="344" y2="194" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
@@ -33,24 +56,24 @@
   <line x1="608" y1="194" x2="648" y2="194" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
   <line x1="648" y1="214" x2="608" y2="214" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
 
-  <rect x="48" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
-  <rect x="48" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <rect x="48" y="120" width="256" height="160" rx="16" fill="url(#card)" stroke="#475569" filter="url(#shadow)" />
+  <rect x="48" y="120" width="256" height="4" rx="2" fill="url(#accent)" filter="url(#glow)" />
   <text x="72" y="158" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700">FRONTEND</text>
   <text x="72" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">React</text>
   <text x="72" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Live UI + Query</text>
   <rect x="72" y="240" width="150" height="24" rx="12" fill="#164e63" />
   <text x="86" y="256" fill="#67e8f9" font-family="Arial, sans-serif" font-size="11">COMPONENT-DRIVEN</text>
 
-  <rect x="352" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
-  <rect x="352" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <rect x="352" y="120" width="256" height="160" rx="16" fill="url(#card)" stroke="#475569" filter="url(#shadow)" />
+  <rect x="352" y="120" width="256" height="4" rx="2" fill="url(#accent)" filter="url(#glow)" />
   <text x="376" y="158" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">API</text>
   <text x="376" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">Hono</text>
   <text x="376" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Typed routes + OpenAPI</text>
   <rect x="376" y="240" width="88" height="24" rx="12" fill="#312e81" />
   <text x="390" y="256" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="11">VALIDATED</text>
 
-  <rect x="656" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
-  <rect x="656" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <rect x="656" y="120" width="256" height="160" rx="16" fill="url(#card)" stroke="#475569" filter="url(#shadow)" />
+  <rect x="656" y="120" width="256" height="4" rx="2" fill="url(#accent)" filter="url(#glow)" />
   <text x="680" y="158" fill="#fcd34d" font-family="Arial, sans-serif" font-size="13" font-weight="700">DATA</text>
   <text x="680" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">SQLite</text>
   <text x="680" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Drizzle migrations</text>
