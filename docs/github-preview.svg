@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+  <title id="title">Fullstack Template architecture preview</title>
+  <desc id="description">Three connected panels representing a Hono API, React frontend, and SQLite database.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#22d3ee" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="1" opacity=".35" />
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect width="960" height="360" rx="24" fill="url(#background)" />
+  <rect width="960" height="360" rx="24" fill="url(#grid)" />
+  <circle cx="840" cy="40" r="180" fill="#8b5cf6" opacity=".12" />
+  <circle cx="80" cy="350" r="170" fill="#22d3ee" opacity=".10" />
+
+  <text x="48" y="58" fill="#f8fafc" font-family="Arial, sans-serif" font-size="24" font-weight="700">Fullstack Template</text>
+  <text x="48" y="84" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">One foundation. Every layer ready.</text>
+
+  <line x1="304" y1="200" x2="344" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="608" y1="200" x2="648" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="48" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
+  <rect x="48" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <text x="72" y="158" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">API</text>
+  <text x="72" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">Hono</text>
+  <text x="72" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Typed routes + OpenAPI</text>
+  <rect x="72" y="240" width="88" height="24" rx="12" fill="#312e81" />
+  <text x="86" y="256" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="11">VALIDATED</text>
+
+  <rect x="352" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
+  <rect x="352" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <text x="376" y="158" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700">FRONTEND</text>
+  <text x="376" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">React</text>
+  <text x="376" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Live UI + Query</text>
+  <rect x="376" y="240" width="150" height="24" rx="12" fill="#164e63" />
+  <text x="390" y="256" fill="#67e8f9" font-family="Arial, sans-serif" font-size="11">COMPONENT-DRIVEN</text>
+
+  <rect x="656" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
+  <rect x="656" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
+  <text x="680" y="158" fill="#fcd34d" font-family="Arial, sans-serif" font-size="13" font-weight="700">DATA</text>
+  <text x="680" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">SQLite</text>
+  <text x="680" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Drizzle migrations</text>
+  <rect x="680" y="240" width="100" height="24" rx="12" fill="#422006" />
+  <text x="694" y="256" fill="#fcd34d" font-family="Arial, sans-serif" font-size="11">PERSISTENT</text>
+
+  <text x="48" y="320" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13">TypeScript throughout</text>
+  <text x="912" y="320" text-anchor="end" fill="#94a3b8" font-family="Arial, sans-serif" font-size="13">Built for iteration</text>
+</svg>
