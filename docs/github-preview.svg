@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
   <title id="title">Fullstack Template architecture preview</title>
-  <desc id="description">Three connected panels representing a Hono API, React frontend, and SQLite database.</desc>
+  <desc id="description">A React frontend connected over HTTP to a Hono API, which connects over SQL to a SQLite database.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f172a" />
@@ -26,24 +26,28 @@
   <text x="48" y="58" fill="#f8fafc" font-family="Arial, sans-serif" font-size="24" font-weight="700">Fullstack Template</text>
   <text x="48" y="84" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">One foundation. Every layer ready.</text>
 
-  <line x1="304" y1="200" x2="344" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="608" y1="200" x2="648" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="324" y="178" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10">HTTP</text>
+  <line x1="304" y1="194" x2="344" y2="194" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="344" y1="214" x2="304" y2="214" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="628" y="178" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10">SQL</text>
+  <line x1="608" y1="194" x2="648" y2="194" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="648" y1="214" x2="608" y2="214" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
 
   <rect x="48" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
   <rect x="48" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
-  <text x="72" y="158" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">API</text>
-  <text x="72" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">Hono</text>
-  <text x="72" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Typed routes + OpenAPI</text>
-  <rect x="72" y="240" width="88" height="24" rx="12" fill="#312e81" />
-  <text x="86" y="256" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="11">VALIDATED</text>
+  <text x="72" y="158" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700">FRONTEND</text>
+  <text x="72" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">React</text>
+  <text x="72" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Live UI + Query</text>
+  <rect x="72" y="240" width="150" height="24" rx="12" fill="#164e63" />
+  <text x="86" y="256" fill="#67e8f9" font-family="Arial, sans-serif" font-size="11">COMPONENT-DRIVEN</text>
 
   <rect x="352" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
   <rect x="352" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
-  <text x="376" y="158" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700">FRONTEND</text>
-  <text x="376" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">React</text>
-  <text x="376" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Live UI + Query</text>
-  <rect x="376" y="240" width="150" height="24" rx="12" fill="#164e63" />
-  <text x="390" y="256" fill="#67e8f9" font-family="Arial, sans-serif" font-size="11">COMPONENT-DRIVEN</text>
+  <text x="376" y="158" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">API</text>
+  <text x="376" y="190" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" font-weight="700">Hono</text>
+  <text x="376" y="216" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Typed routes + OpenAPI</text>
+  <rect x="376" y="240" width="88" height="24" rx="12" fill="#312e81" />
+  <text x="390" y="256" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="11">VALIDATED</text>
 
   <rect x="656" y="120" width="256" height="160" rx="16" fill="#111827" stroke="#475569" />
   <rect x="656" y="120" width="256" height="4" rx="2" fill="url(#accent)" />
